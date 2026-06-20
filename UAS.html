@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul laman -->
+    <title>LMS PKN - Hak dan Kewajiban Warga Negara</title>
+    
+    <!-- Menambahkan Font Poppins dari Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- ============== CSS ================ -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============== MENU =============== -->
+    <nav id="main-nav">
+        <div class="logo">EduCivics LMS</div>
+        <ul>
+            <li><a onclick="navigateTo('home-page')" id="nav-home-page">Beranda</a></li>
+            <li><a onclick="navigateTo('materi-page')" id="nav-materi-page">Materi</a></li>
+            <li><a onclick="navigateTo('quiz-page')" id="nav-quiz-page">Quiz</a></li>
+            <li><a onclick="logout()" style="background-color: #ef4444;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===========  LOGIN ================ -->
+    <div id="login-page" class="container page-section active">
+        <h2>Selamat Datang di LMS</h2>
+        <p style="text-align: center;">Silahkan login untuk mengakses materi Pembelajaran.</p>
+        <div class="media-center">
+            <!-- Image tag dengan fallback (Gambar yang dilampirkan pengguna) -->
+            <img src="garuda.jpg" onerror="this.src='https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=400&q=80'" alt="Ilustrasi Timbangan Hak dan Kewajiban" style="max-width: 200px;">
+        </div>
+        <form onsubmit="handleLogin(event)">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Masukkan username (bebas)" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Masukkan password (bebas)" required>
+            </div>
+            <button type="submit">Masuk ke LMS</button>
+        </form>
+    </div>
+
+
+    <!-- ===========  BERANDA ============== -->
+    <div id="home-page" class="container page-section">
+        <h1>Beranda</h1>
+        <p>Halo, selamat datang di Portal Pembelajaran Mandiri! Modul ini dirancang untuk mendalami pemahaman kita bersama mengenai <mark>Hak dan Kewajiban Warga Negara</mark>.</p>
+        
+        <div class="media-center">
+            <!-- Gambar dari lampiran -->
+            <img src="cover.jpeg" style="width: 50%; height: auto;" alt="Poster Hak dan Kewajiban Warga Negara">
+        </div>
+        <p>
+            Dalam konteks negara demokrasi seperti Indonesia, keseimbangan antara <b>hak</b> dan <b>kewajiban</b> sangat penting agar kehidupan berbangsa dan bernegara berjalan dengan <i>adil, tertib, dan harmonis</i>. 
+            Melalui materi ini, diharapkan Anda mampu memahami dan mengimplementasikan nilai-nilai tersebut di masyarakat.
+        </p>
+
+        <p>
+            Sebelum memulai pembelajaran, mari kita mendengar lagu Indonesia Raya terlebih dahulu
+        </p>
+            <p><strong>Lagu Indonesia Raya:</strong></p>
+       
+            <audio controls>
+                <source src="Indonesia Raya.mp3" type="audio/ogg">
+                Maaf, browser Anda tidak mendukung tag audio.
+            </audio>
+
+        <p>
+            <small>Silakan navigasi menggunakan menu di atas untuk mulai membaca <a href="#" onclick="navigateTo('materi-page'); return false;">Materi</a> atau menguji pemahaman Anda di bagian Quiz.</small>
+        </p>
+    </div>
+
+
+    <!-- ===========  MATERI =============== -->
+    <div id="materi-page" class="container page-section">
+        <h1>Hak dan Kewajiban Warga Negara</h1>
+
+        <!-- Formatting elements -->
+        <p>
+            <strong>Pengertian Hak dan Kewajiban Warga Negara</strong><br>
+            Hak dan kewajiban warga negara merupakan dua hal yang saling berkaitan dan tidak dapat dipisahkan. <del>Penduduk Asing</del> <ins>Warga negara</ins> memiliki hak khusus yang diatur oleh undang-undang.
+        </p>
+
+        <!-- Quotation -->
+        <blockquote>
+            Hak warga negara adalah segala sesuatu yang dimiliki oleh setiap individu sebagai anggota suatu negara dan dilindungi oleh hukum, seperti hak untuk hidup, hak berpendapat, hak memperoleh pendidikan, dan hak untuk ikut serta dalam pemerintahan.
+        </blockquote>
+
+        <p>
+            Sementara itu, <q>kewajiban warga negara adalah segala hal yang harus dilakukan oleh setiap individu sebagai bentuk tanggung jawab terhadap negara</q>, seperti menaati hukum, membayar pajak, serta ikut menjaga keamanan dan ketertiban masyarakat.
+        </p>
+
+        <h2>Dasar Hukum</h2>
+        <p>Hak dan kewajiban diatur secara jelas dalam UUD 1945, terutama pada Bab X dan Bab X<sup>A</sup> (Amandemen Ke-2).</p>
+
+        <!-- Tabel -->
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2" style="text-align: center; vertical-align: middle;">Sumber Hukum</th>
+                    <th colspan="2" style="text-align: center;">Detail Aturan (Pasal UUD 1945)</th>
+                </tr>
+                <tr>
+                    <th>Pasal</th>
+                    <th>Isi Ketentuan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <!-- Rowspan usage -->
+                    <td rowspan="5" style="font-weight: bold; text-align: center;">UUD 1945</td>
+                    <td>Pasal 27 ayat (1)</td>
+                    <td>Setiap warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan.</td>
+                </tr>
+                <tr>
+                    <td>Pasal 27 ayat (3)</td>
+                    <td>Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.</td>
+                </tr>
+                <tr>
+                    <td>Pasal 28A–28J</td>
+                    <td>Mengatur hak asasi manusia (hak hidup, berpendapat, pendidikan, beragama).</td>
+                </tr>
+                <tr>
+                    <td>Pasal 30 ayat (1)</td>
+                    <td>Hak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara.</td>
+                </tr>
+                <tr>
+                    <td>Pasal 31 ayat (1)</td>
+                    <td>Setiap warga negara berhak mendapat pendidikan.</td>
+                </tr>
+                <tr>
+                    <td><strong>Undang-Undang</strong></td>
+                    <td colspan="2">UU No 39 Tahun 1999 (HAM) dan UU No 12 Tahun 2006 (Kewarganegaraan RI).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Contoh dalam Kehidupan Sehari-hari</h2>
+        <p>Berikut contoh penerapannya di berbagai bidang (sosial kemasyarakatan):</p>
+        
+        <!-- Nested List -->
+        <ol>
+            <li><strong>Bidang Politik</strong>
+                <ul>
+                    <li><em>Hak:</em> Memilih dan dipilih dalam pemilihan umum.</li>
+                    <li><em>Kewajiban:</em> Menghormati hasil pemilu dan menaati peraturan.</li>
+                </ul>
+            </li>
+            <li><strong>Bidang Pendidikan</strong>
+                <ul>
+                    <li><em>Hak:</em> Mendapatkan pendidikan yang layak dan berkualitas.</li>
+                    <li><em>Kewajiban:</em> Mengikuti pendidikan dasar yang diwajibkan oleh pemerintah.</li>
+                </ul>
+            </li>
+            <li><strong>Bidang Sosial dan Ekonomi</strong>
+                <ul>
+                    <li><em>Hak:</em> Memperoleh pekerjaan dan penghidupan yang layak.</li>
+                    <li><em>Kewajiban:</em> Membayar pajak sebagai kontribusi pembangunan.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h2>Media Pembelajaran Interaktif</h2>
+        <div class="media-center">
+            <p><strong>Simak Video Ilustrasi Berikut:</strong></p>
+            <!-- Tag Video -->
+            <video controls width="600">
+                <source src="video hak dan kewajiban warga negara.mp4" type="video/mp4">
+                Maaf, browser Anda tidak mendukung tag video.
+            </video>
+        </div>
+    </div>
+
+
+    <!-- =========== HALAMAN QUIZ ================= -->
+    <div id="quiz-page" class="container page-section">
+        <h1>Uji Pemahaman (Quiz)</h1>
+        <p>Kerjakan soal-soal di bawah ini untuk menguji pemahaman Anda mengenai Hak dan Kewajiban Warga Negara.</p>
+
+        <form id="quiz-form">
+            <div class="quiz-question">
+                <p><strong>1. Apa yang dimaksud dengan hak warga negara?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q1" value="a"> A. Segala hal yang harus dilakukan oleh individu sebagai bentuk tanggung jawab kepada negara.</label>
+                    <label><input type="radio" name="q1" value="b"> B. Segala sesuatu yang dimiliki oleh setiap individu sebagai anggota suatu negara dan dilindungi oleh hukum.</label>
+                    <label><input type="radio" name="q1" value="c"> C. Aturan hukum yang dibuat untuk membatasi ruang gerak masyarakat.</label>
+                    <label><input type="radio" name="q1" value="d"> D. Iuran wajib yang dibayarkan oleh masyarakat untuk pembangunan nasional.</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>2. Apa pengertian dari kewajiban warga negara?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q2" value="a"> A. Segala hal yang harus dilakukan oleh setiap individu sebagai bentuk tanggung jawab terhadap negara.</label>
+                    <label><input type="radio" name="q2" value="b"> B. Hak istimewa yang hanya diberikan kepada kelompok tertentu dalam negara.</label>
+                    <label><input type="radio" name="q2" value="c"> C. Kebebasan penuh tanpa batas yang dimiliki oleh setiap warga negara.</label>
+                    <label><input type="radio" name="q2" value="d"> D. Perlindungan hukum yang diberikan oleh negara kepada penduduknya.</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>3. Mengapa keseimbangan antara hak dan kewajiban sangat penting dalam konteks negara demokrasi seperti Indonesia?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q3" value="a"> A. Agar pemerintah dapat mengontrol seluruh aktivitas warganya.</label>
+                    <label><input type="radio" name="q3" value="b"> B. Agar kehidupan berbangsa dan bernegara berjalan dengan adil, tertib, dan harmonis.</label>
+                    <label><input type="radio" name="q3" value="c"> C. Untuk mempercepat proses pergantian kekuasaan dalam pemerintahan.</label>
+                    <label><input type="radio" name="q3" value="d"> D. Supaya warga negara tidak perlu lagi melaksanakan kewajiban hukum.</label>
+                </div>
+            </div>
+            <div class="quiz-question">
+                <p><strong>4. Hak dan kewajiban warga negara Indonesia diatur secara jelas dalam UUD 1945, khususnya pada bab...</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q4" value="a"> A. Bab I dan Bab II</label>
+                    <label><input type="radio" name="q4" value="b"> B. Bab V dan Bab VI</label>
+                    <label><input type="radio" name="q4" value="c"> C. Bab X tentang Warga Negara dan Penduduk serta Bab XA tentang Hak Asasi Manusia</label>
+                    <label><input type="radio" name="q4" value="d"> D. Bab XI tentang Agama dan Bab XII tentang Pertahanan Negara</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>5. Pasal berapakah dalam UUD 1945 yang menyatakan bahwa setiap warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q5" value="a"> A. Pasal 27 ayat (1)</label>
+                    <label><input type="radio" name="q5" value="b"> B. Pasal 27 ayat (3).</label>
+                    <label><input type="radio" name="q5" value="c"> C. Pasal 30 ayat (1)</label>
+                    <label><input type="radio" name="q5" value="d"> D. Pasal 31 ayat (1)</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>6. Menurut UUD 1945 Pasal 30 ayat (1), warga negara memiliki hak dan kewajiban untuk ikut serta dalam...</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q6" value="a"> A. Upaya pembelaan negara</label>
+                    <label><input type="radio" name="q6" value="b"> B. Usaha pertahanan dan keamanan negara</label>
+                    <label><input type="radio" name="q6" value="c"> C. Pemilihan umum secara demokratis</label>
+                    <label><input type="radio" name="q6" value="d"> D. Mengikuti pendidikan dasar</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>7. Selain UUD 1945, peraturan perundang-undangan apa yang secara khusus mengatur tentang Hak Asasi Manusia di Indonesia?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q7" value="a"> A. Undang-Undang Nomor 12 Tahun 2006</label>
+                    <label><input type="radio" name="q7" value="b"> B. Undang-Undang Nomor 39 Tahun 1999</label>
+                    <label><input type="radio" name="q7" value="c"> C. Undang-Undang Nomor 20 Tahun 2003</label>
+                    <label><input type="radio" name="q7" value="d"> D. Undang-Undang Nomor 10 Tahun 2004</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>8. Di bidang politik, manakah yang merupakan contoh kewajiban warga negara dalam kehidupan sehari-hari?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q8" value="a"> A. Memilih dan dipilih dalam pemilihan umum.</label>
+                    <label><input type="radio" name="q8" value="b"> B. Menghormati hasil pemilu dan menaati peraturan yang berlaku dalam proses demokrasi.</label>
+                    <label><input type="radio" name="q8" value="c"> C. Mendapatkan perlindungan dan keadilan yang sama di hadapan hukum.</label>
+                    <label><input type="radio" name="q8" value="d"> D. Membayar pajak sebagai kontribusi terhadap pembangunan nasional.</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>9. Membayar pajak sebagai kontribusi terhadap pembangunan nasional merupakan contoh penerapan kewajiban warga negara di bidang...</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q9" value="a"> A. Politik</label>
+                    <label><input type="radio" name="q9" value="b"> B. Hukum</label>
+                    <label><input type="radio" name="q9" value="c"> C. Pendidikan</label>
+                    <label><input type="radio" name="q9" value="d"> D. Sosial dan Ekonomi</label>
+                </div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>10. Di bidang pendidikan, apa yang menjadi kewajiban warga negara berdasarkan materi tersebut?</strong></p>
+                <div class="quiz-options">
+                    <label><input type="radio" name="q10" value="a"> A. Mendapatkan pendidikan yang layak dan berkualitas.</label>
+                    <label><input type="radio" name="q10" value="b"> B. Mengikuti pendidikan dasar yang diwajibkan oleh pemerintah serta menghormati tenaga pendidik.</label>
+                    <label><input type="radio" name="q10" value="c"> C. Menyediakan sarana dan prasarana sekolah secara mandiri.</label>
+                    <label><input type="radio" name="q10" value="d"> D. Menentukan kurikulum pendidikan nasional yang berlaku.</label>
+                </div>
+            </div>
+
+            <button type="button" onclick="submitQuiz()">Kumpulkan Jawaban</button>
+        </form>
+
+        <div id="quiz-result"></div>
+    </div>
+    <!-- =========== JAVASCRIPT ============ -->
+    <script src="javascript.js"></script>
+</body>
+</html>
